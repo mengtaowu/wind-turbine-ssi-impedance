@@ -70,29 +70,32 @@ For advanced **3D seawater–Biot fluid-saturated seabed–monopile coupled elas
 ```bibtex
 @article{wu2026oe,
   author  = {Wu, Mengtao and Lu, Yugang and Tang, Yanling and Dai, Kaoshan and Ba, Zhenning and Wang, Bin and Li, Tao},
-  title   = {Dynamic soil--structure interaction of monopile-supported offshore wind turbines on fluid-saturated seabeds under obliquely incident seismic waves},
+  title   = {Monopile-supported offshore wind turbine on a saturated seabed: Dynamic behavior across seismic-wave incidence angles},
   journal = {Ocean Engineering},
   volume  = {373},
   pages   = {129520},
-  year    = {2026}
+  year    = {2026},
+  doi     = {10.1016/j.oceaneng.2026.129520}
 }
 
 @article{lu2026sdee,
   author  = {Lu, Yugang and Ba, Zhenning and Wu, Mengtao and Li, Tao and Dai, Kaoshan and Wang, J. and Wang, Bin and AlHamaydeh, M.},
-  title   = {Seismic response of wind turbines on coastal soft-soil sites under obliquely incident seismic waves considering soil--structure interaction},
+  title   = {Dynamic performance evaluation of wind turbines on coastal soft-soil sites subjected to oblique-incident seismic waves},
   journal = {Soil Dynamics and Earthquake Engineering},
   volume  = {209},
   pages   = {110468},
-  year    = {2026}
+  year    = {2026},
+  doi     = {10.1016/j.soildyn.2026.110468}
 }
 
 @article{wang2025re,
   author  = {Wang, Wei and Wang, J. and Dai, Kaoshan and Ba, Zhenning and Wu, Mengtao and Zhou, B. and Sharbati, R. and El Damatty, A.},
-  title   = {Seismic fragility analysis of near-fault mountainous wind turbines considering source--path--site effects},
+  title   = {Seismic fragility analysis of near-fault mountainous wind turbines considering source-path-site effects},
   journal = {Renewable Energy},
   volume  = {254},
   pages   = {123706},
-  year    = {2025}
+  year    = {2025},
+  doi     = {10.1016/j.renene.2025.123706}
 }
 ```
 
